@@ -19,6 +19,6 @@ const Highlights = () => {
       </div>
     </section>
   )
-}dfhgfjghh
+}
 
 export default Highlights
