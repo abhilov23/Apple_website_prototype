@@ -27,13 +27,8 @@ const Highlights = () => {
             </p>
           </div>
         </div>
-<<<<<<< Updated upstream
 
         <VideoCarousel />
-=======
-dfnddddddddddddddd
-        <VideoCarousel />avsdnffffffffff
->>>>>>> Stashed changes
       </div>
     </section>
   )
